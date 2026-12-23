@@ -1,25 +1,39 @@
-# Hi, I'm Johannes Wong.
+# Johannes Wong
 
-**Climber · Kayaker · Agricultural Science student at UTAR**
+**BSc (Hons) Agricultural Science · Universiti Tunku Abdul Rahman (UTAR)**  
+Campus E-Bike Operations · TAIGU
 
-Sport climbing (SNCS Level 3) and 3-Star kayaking are a big part of my life. I also build practical tools for the problems I encounter in nature, research and everyday work.
+I build practical software for data, research, local archives and everyday work. My background includes phasmid research at NUS, veterinary internship, climbing instruction and Scouting.
 
-[Portfolio](https://lakeclimber.github.io/automation-lab/) · [Instagram](https://www.instagram.com/lakeclimber/) · [LinkedIn](https://www.linkedin.com/in/johannes-wong-66ab38345/) · [REXPORT Plus](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo)
+[**Portfolio**](https://lakeclimber.github.io/) · [LinkedIn](https://www.linkedin.com/in/johannes-wong-66ab38345/) · [Instagram](https://www.instagram.com/lakeclimber/)
 
-## What I've built
+## Selected projects
 
-[![Project overview: Reel Logger, REXPORT Plus and personal media library](https://raw.githubusercontent.com/lakeclimber/automation-lab/main/project-map.svg)](https://github.com/lakeclimber/automation-lab)
+### REXPORT Plus — published Chrome extension
 
-- **Reel Logger:** nearly 5 million Reel views; built a Python logger, dashboard and forecast study to make the growth measurable.
-- **REXPORT Plus:** published Chrome extension, version 1.6.66. [Try it on the Chrome Web Store.](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo)
-- **Personal media library:** USB-to-private-Telegram prototype, with SHA-256 deduplication, OCR and 4,000+ verified original-file receipts in its trial. Full-device backup and restore testing are ongoing.
+<a href="https://lakeclimber.github.io/automation-lab/#rexport"><img src="https://lakeclimber.github.io/automation-lab/rexport-official-workspace.png" width="460" alt="Published REXPORT Plus Chrome extension workspace with visible sample data" /></a>
 
-- **ATLAS:** experimental local AI-assisted Mac automation prototype, combining controlled UI actions with state checks. Model-driven reliability and recovery are still being developed.
+Local-first workspace for deliberately selected web content. Version 1.6.66; published Store screenshot with sample data.  
+[Chrome Web Store](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo) · [Real demo & engineering](https://lakeclimber.github.io/automation-lab/#rexport)
+
+### Reel Logger — measured data
+
+<a href="https://lakeclimber.github.io/automation-lab/#reel"><img src="https://lakeclimber.github.io/automation-lab/reel-actual-views.png" width="460" alt="Actual cumulative Reel views chart, 1775 timestamped measurements and 4989076 observed views on 23 December 2026" /></a>
+
+Python logger and dashboard; **1,775 timestamped readings** and **4,989,076 observed views** by 23 Dec 2026. Recording gaps remain visible.  
+[Real dashboard demo & methods](https://lakeclimber.github.io/automation-lab/#reel)
+
+### Telegram Library — verified backup prototype
+
+<a href="https://lakeclimber.github.io/automation-lab/#telegram"><img src="https://lakeclimber.github.io/automation-lab/telegram-gallery-demo.png?v=public-photo" width="460" alt="Actual Winnie Library search demonstration with the author's genuine public chicken Reel cover and demo catalogue" /></a>
+
+USB-to-private-Telegram archive with local search and deduplication; 4,000+ verified original-file receipts in its trial. Screenshot shows only the public-photo demo catalogue; full-device coverage remains under evaluation.  
+[Real gallery demo & methods](https://lakeclimber.github.io/automation-lab/#telegram)
+
+**ATLAS** · Experimental local Mac automation prototype. [Prototype notes](https://lakeclimber.github.io/automation-lab/#atlas)
 
 ## How I work
 
-Python · data validation and time-series analysis · Chrome MV3 extensions · SQLite · local-first automation · field research
+Python · data validation · Chrome MV3 · SQLite · local-first automation · reproducible tests
 
-I prefer reproducible tests, verified results and tools that actually solve a problem. [Explore the case studies and run a safe synthetic workshop demo.](https://lakeclimber.github.io/automation-lab/)
-
-*Open to practical automation, agricultural technology, workshops and collaborations.*
+[Explore the projects and safe synthetic workshop](https://github.com/lakeclimber/automation-lab) · [Education, work and verified qualifications](https://lakeclimber.github.io/automation-lab/#experience)
