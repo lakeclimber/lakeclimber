@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/lakeclimber/automation-lab/main/johannes-portrait.jpg" alt="Johannes Wong" width="155" align="right">
-
 # Hi, I'm Johannes Wong.
 
 **Climber · Kayaker · Agricultural Science student at UTAR**
@@ -7,8 +5,6 @@
 Sport climbing (SNCS Level 3) and 3-Star kayaking are a big part of my life. I also build practical tools for the problems I encounter in nature, research and everyday work.
 
 [Portfolio](https://lakeclimber.github.io/automation-lab/) · [Instagram](https://www.instagram.com/lakeclimber/) · [LinkedIn](https://www.linkedin.com/in/johannes-wong-66ab38345/) · [REXPORT Plus](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo)
-
-<br clear="right">
 
 ## What I've built
 
