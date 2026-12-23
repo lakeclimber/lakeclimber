@@ -18,6 +18,8 @@ Sport climbing (SNCS Level 3) and 3-Star kayaking are a big part of my life. I a
 - **REXPORT Plus:** published Chrome extension, version 1.6.66. [Try it on the Chrome Web Store.](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo)
 - **Personal media library:** USB-to-private-Telegram prototype, with SHA-256 deduplication, OCR and 4,000+ verified original-file receipts in its trial. Full-device backup and restore testing are ongoing.
 
+- **ATLAS:** experimental local AI-assisted Mac automation prototype, combining controlled UI actions with state checks. Model-driven reliability and recovery are still being developed.
+
 ## How I work
 
 Python · data validation and time-series analysis · Chrome MV3 extensions · SQLite · local-first automation · field research
