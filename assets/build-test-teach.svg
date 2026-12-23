@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Build. Test. Teach.</title><desc id="desc">Dark forest green editorial banner, cream title and lime accent.</desc>
+<rect width="1200" height="280" fill="#122c27"/><path d="M0 266H1200V280H0Z" fill="#bad891"/><path d="M1000 0H1200V70Z" fill="#254840"/>
+<path d="M971 0V280M1015 0V280M1059 0V280M1103 0V280M1147 0V280M0 48H1200M0 232H1200" stroke="#34534a" opacity=".55"/>
+<rect x="56" y="57" width="14" height="14" rx="7" fill="#bad891"/><text x="86" y="72" fill="#bad891" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" letter-spacing="4">PRACTICAL SOFTWARE</text>
+<text x="53" y="191" fill="#f5f1e7" font-family="Arial, Helvetica, sans-serif" font-size="103" font-weight="700" letter-spacing="-5">Build. Test. Teach.</text><path d="M965 127h158m-51-51 51 51-51 51" fill="none" stroke="#bad891" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
