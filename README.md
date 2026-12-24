@@ -11,6 +11,16 @@ I want to teach students how to turn everyday problems into useful tools with fr
 
 My background includes phasmid research at NUS, veterinary care as an intern, climbing instruction and Scouting. [Education, experience & qualifications ↗](https://lakeclimber.github.io/automation-lab/#experience)
 
+## Start here
+
+1. [Automation Lab](https://lakeclimber.github.io/automation-lab/) — flagship portfolio and evidence.
+2. [Free AI Tools I Actually Found Useful](https://lakeclimber.github.io/automation-lab/free-ai-tools.html) — Claude, Muse, Antigravity, DeepSeek, ChatGPT, Stitch, There's An AI For That; more pending Winnie.
+3. [Reel Logger](https://github.com/lakeclimber/reel-logger) — creator analytics/data validation.
+4. [REXPORT Plus docs](https://github.com/lakeclimber/rexport-docs) — local-first export guide.
+5. [TeleBackup](https://github.com/lakeclimber/telebackup) — Telegram archive/storage guide.
+
+Suggested pinned repos (pinning needs GitHub profile UI; no API tool available): automation-lab, rexport-docs, reel-logger, telebackup, spatial-iq-lab, atlas-case-study.
+
 ## What I've built
 
 ### 01 / REXPORT Plus
