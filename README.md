@@ -63,6 +63,12 @@ Combines planning, deterministic UI actions and state verification; model-driven
 
 [Try the interactive demo ↗](https://lakeclimber.github.io/koi-pond-pet/) · [Repository](https://github.com/lakeclimber/koi-pond-pet)
 
+### 06 / Spatial IQ Practice Lab
+
+**Free offline visual reasoning practice** · Five puzzle types, three difficulty levels, no sign-in. Not a standardized IQ assessment.
+
+[Try the practice game ↗](https://lakeclimber.github.io/spatial-iq-lab/) · [Repository](https://github.com/lakeclimber/spatial-iq-lab)
+
 ## Learn with me
 
 1. **Build** one small tool around a real problem.
