@@ -23,7 +23,7 @@ A local-first workspace that captures deliberately selected web content, organiz
 
 <sub>Official Chrome Web Store screenshot · sample data only.</sub>
 
-[**Install from Chrome Web Store ↗**](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo) · [Watch real demo](https://lakeclimber.github.io/automation-lab/#rexport)
+[**Install from Chrome Web Store ↗**](https://chromewebstore.google.com/detail/rexport-plus/ddfikpadidhiimlhbfjpmoefdjfimodo) · [Watch real demo](https://lakeclimber.github.io/automation-lab/#rexport) · [Product guide](https://lakeclimber.github.io/rexport-docs/) · [Repository](https://github.com/lakeclimber/rexport-docs)
 
 ### 02 / Reel Logger
 
@@ -35,7 +35,7 @@ Built a Python logger to study growth using recorded, validated Instagram Insigh
 
 <sub>Historical chart · 1,775 timestamped readings · 4,989,076 observed views at 10:37 MYT, 23 Dec 2026. The Reel later exceeded 5 million.</sub>
 
-[**Real dashboard demo & methods ↗**](https://lakeclimber.github.io/automation-lab/#reel) · [Original Reel](https://www.instagram.com/lakeclimber/reel/DhLKZkfR6aL/)
+[**Real dashboard demo & methods ↗**](https://lakeclimber.github.io/automation-lab/#reel) · [Original Reel](https://www.instagram.com/lakeclimber/reel/DhLKZkfR6aL/) · [Interactive project guide](https://lakeclimber.github.io/reel-logger/) · [Repository](https://github.com/lakeclimber/reel-logger)
 
 ### 03 / Winnie Library
 
@@ -47,7 +47,7 @@ A private USB-to-Telegram archive with original-file receipts, local OCR, dedupl
 
 <sub>Working interface · real public Reel cover and harmless demonstration documents, not personal archive contents.</sub>
 
-[**Real gallery demo & engineering ↗**](https://lakeclimber.github.io/automation-lab/#telegram)
+[**Real gallery demo & engineering ↗**](https://lakeclimber.github.io/automation-lab/#telegram) · [TeleBackup storage guide](https://lakeclimber.github.io/telebackup/) · [Repository](https://github.com/lakeclimber/telebackup)
 
 ### 04 / ATLAS
 
@@ -55,7 +55,13 @@ A private USB-to-Telegram archive with original-file receipts, local OCR, dedupl
 
 Combines planning, deterministic UI actions and state verification; model-driven recovery remains under development. Not production-ready.
 
-[Prototype notes ↗](https://lakeclimber.github.io/automation-lab/#atlas)
+[Prototype notes ↗](https://lakeclimber.github.io/automation-lab/#atlas) · [Engineering case study](https://lakeclimber.github.io/atlas-case-study/) · [Repository](https://github.com/lakeclimber/atlas-case-study)
+
+### 05 / Koi Pond Pet
+
+**Experimental browser UI prototype** · Three pond modes with pointer-through overlay design. Explore the standalone interactive schematic, not an installable release.
+
+[Try the interactive demo ↗](https://lakeclimber.github.io/koi-pond-pet/) · [Repository](https://github.com/lakeclimber/koi-pond-pet)
 
 ## Learn with me
 
