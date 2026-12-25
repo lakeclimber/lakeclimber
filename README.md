@@ -5,22 +5,28 @@ Campus E-Bike Operations · TAIGU
 
 [**Personal portfolio ↗**](https://lakeclimber.github.io/) · [LinkedIn](https://www.linkedin.com/in/johannes-wong-66ab38345/) · [Instagram](https://www.instagram.com/lakeclimber/)
 
+**Observe a problem. Build a solution. Share what works.**
+
+I want to help anyone learn AI, from their first useful prompt to building and testing their own tools. I start with real problems, use AI where it helps, verify the results against evidence, and share what I learn using freely accessible resources wherever possible.
+
+**Observe → Understand → Build → Test → Improve → Teach**
+
+## Learn AI, step by step
+
+1. **Start with AI.** [Free AI Tools guide](https://lakeclimber.github.io/automation-lab/free-ai-tools.html) — choose one tool, try a real task, recognise its limits and check the answer.
+2. **Think like a builder.** [Interactive debugging workshop](https://lakeclimber.github.io/automation-lab/#debugging-lab) — find an error, fix it, and verify the repair.
+3. **Test what AI actually does.** [Model Test Recorder](https://lakeclimber.github.io/automation-lab/model-test-recorder/) · [OCR verification lesson](https://github.com/lakeclimber/automation-lab/tree/main/lessons/ocr-verification) — compare predictions, spot text recognition errors and learn why confidence is not correctness.
+4. **Build practical systems.** [Reel Logger](https://lakeclimber.github.io/reel-logger/) · [TeleBackup](https://lakeclimber.github.io/telebackup/) · [REXPORT Plus docs](https://lakeclimber.github.io/rexport-docs/) · [ATLAS case study (experimental)](https://lakeclimber.github.io/atlas-case-study/) — explore data capture, storage, automation, testing and recovery.
+
+No programming experience is needed to begin. The synthetic browser lessons require no account or payment; later exercises may require free software or existing hardware. External AI services have their own limits and availability.
+
+[**Explore the learning hub ↗**](https://lakeclimber.github.io/automation-lab/#learn) · [Teaching materials and source](https://github.com/lakeclimber/automation-lab)
+
 <img src="assets/build-test-teach.svg" alt="Build. Test. Teach. — practical software" width="100%" />
 
-I want to teach students how to turn everyday problems into useful tools with free AI resources. Start with a real need, troubleshoot when things fail, and verify the result instead of accepting an answer blindly.
+## Real problems, real projects
 
-My background includes phasmid research at NUS, veterinary care as an intern, climbing instruction and Scouting. [Education, experience & qualifications ↗](https://lakeclimber.github.io/automation-lab/#experience)
-
-## Start here
-
-1. [Automation Lab](https://lakeclimber.github.io/automation-lab/) — flagship portfolio and evidence.
-2. [Free AI Tools I Actually Found Useful](https://lakeclimber.github.io/automation-lab/free-ai-tools.html) — personal list with beginner exercises, free-tier limits and warnings.
-3. [Reel Logger](https://github.com/lakeclimber/reel-logger) — creator analytics/data validation.
-4. [REXPORT Plus docs](https://github.com/lakeclimber/rexport-docs) — local-first export guide.
-5. [TeleBackup](https://github.com/lakeclimber/telebackup) — Telegram archive/storage guide.
-
-
-## What I've built
+These are problems I encountered and the practical tools I built. Released tools, working experiments and prototypes are labelled separately.
 
 ### 01 / REXPORT Plus
 
@@ -40,15 +46,15 @@ A local-first workspace that captures deliberately selected web content, organiz
 
 Built a Python logger to study growth using recorded, validated Instagram Insights data. Missing readings stay visible instead of being disguised as measurements.
 
-<a href="https://lakeclimber.github.io/automation-lab/#reel"><img src="https://lakeclimber.github.io/automation-lab/reel-actual-views.png" width="720" alt="Actual cumulative Reel views chart: 1,775 timestamped readings and 4,989,076 observed views at the historical snapshot" /></a>
+<a href="https://lakeclimber.github.io/automation-lab/#reel"><img src="https://lakeclimber.github.io/automation-lab/reel-actual-views.png" width="720" alt="Actual cumulative Reel views chart: 1,962 timestamped readings and 5,045,109 observed views on 23 Dec 2026 at 17:53:13 MYT" /></a>
 
-<sub>Historical chart · 1,775 timestamped readings · 4,989,076 observed views at 10:37 MYT, 23 Dec 2026. The Reel later exceeded 5 million.</sub>
+<sub>Historical chart · 1,962 timestamped readings · 5,045,109 observed views at 17:53:13 MYT, 23 Dec 2026. Dated snapshot, not a live counter.</sub>
 
 [**Real dashboard demo & methods ↗**](https://lakeclimber.github.io/automation-lab/#reel) · [Original Reel](https://www.instagram.com/lakeclimber/reel/DhLKZkfR6aL/) · [Interactive project guide](https://lakeclimber.github.io/reel-logger/) · [Repository](https://github.com/lakeclimber/reel-logger)
 
 ### 03 / Winnie Library
 
-**5,000+ verified original-file receipts** · Backup trial ongoing
+**Verified original-file receipts** · Backup trial ongoing
 
 A private USB-to-Telegram archive with original-file receipts, local OCR, deduplication and a searchable gallery. Full-device coverage is still being evaluated; Telegram is a secondary copy.
 
@@ -78,13 +84,10 @@ Combines planning, deterministic UI actions and state verification; model-driven
 
 [Try the practice game ↗](https://lakeclimber.github.io/spatial-iq-lab/) · [Repository](https://github.com/lakeclimber/spatial-iq-lab)
 
-## Learn with me
+## About me
 
-1. **Build** one small tool around a real problem.
-2. **Troubleshoot** with a free AI assistant, logs and small tests.
-3. **Verify** the output and preserve reproducible evidence.
-4. **Share** the process so someone else can learn it too.
+My background includes phasmid research at NUS, veterinary care as an intern, climbing instruction and Scouting. I study Agricultural Science at UTAR and support campus e-bike operations at TAIGU. I apply the same approach to fieldwork, software and everyday problems: observe carefully, test the evidence, and improve the solution.
 
-[Start the free synthetic workshop ↗](https://lakeclimber.github.io/automation-lab/#learn) · [Teaching materials & source](https://github.com/lakeclimber/automation-lab)
+[Education, experience & qualifications ↗](https://lakeclimber.github.io/automation-lab/#experience)
 
 Python · Chrome MV3 · SQLite · local-first automation · data validation · reproducible tests
