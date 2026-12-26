@@ -13,6 +13,10 @@ I want to help anyone learn AI, from their first useful prompt to building and t
 
 ## Learn AI, step by step
 
+[**Open the free interactive Learning Centre →**](https://lakeclimber.github.io/automation-lab/learning/)
+
+Nine hands-on browser playgrounds. Choose an audience guide, click and experiment with AI, data, automation and testing. Start anywhere: there is no exam, account or paid AI required for the playgrounds.
+
 1. **Start with AI.** [Free AI Tools guide](https://lakeclimber.github.io/automation-lab/free-ai-tools.html) — choose one tool, try a real task, recognise its limits and check the answer.
 2. **Think like a builder.** [Interactive debugging workshop](https://lakeclimber.github.io/automation-lab/#debugging-lab) — find an error, fix it, and verify the repair.
 3. **Test what AI actually does.** [Model Test Recorder](https://lakeclimber.github.io/automation-lab/model-test-recorder/) · [OCR verification lesson](https://github.com/lakeclimber/automation-lab/tree/main/lessons/ocr-verification) — compare predictions, spot text recognition errors and learn why confidence is not correctness.
@@ -20,7 +24,7 @@ I want to help anyone learn AI, from their first useful prompt to building and t
 
 No programming experience is needed to begin. The synthetic browser lessons require no account or payment; later exercises may require free software or existing hardware. External AI services have their own limits and availability.
 
-[**Explore the learning hub ↗**](https://lakeclimber.github.io/automation-lab/#learn) · [Teaching materials and source](https://github.com/lakeclimber/automation-lab)
+[**Explore all nine playgrounds ↗**](https://lakeclimber.github.io/automation-lab/learning/) · [Teaching materials and source](https://github.com/lakeclimber/automation-lab)
 
 <img src="assets/build-test-teach.svg" alt="Build. Test. Teach. — practical software" width="100%" />
 
