@@ -50,7 +50,7 @@ A local-first workspace that captures deliberately selected web content, organiz
 
 Built a Python logger to study growth using recorded, validated Instagram Insights data. Missing readings stay visible instead of being disguised as measurements.
 
-[**Explore Reel Observatory — interactive creator dashboard ↗**](https://lakeclimber.github.io/reel-logger/observatory.html) · Sort, filter and explore a visual leaderboard with synthetic examples or your own locally imported data.
+[**Explore Reel Observatory — interactive creator dashboard ↗**](https://lakeclimber.github.io/reel-logger/observatory.html) · Sort and filter my dated Reel leaderboard and import your own data locally. Public metrics are a reported snapshot, not a live feed.
 
 <a href="https://lakeclimber.github.io/automation-lab/#reel"><img src="https://lakeclimber.github.io/automation-lab/reel-actual-views.png" width="720" alt="Actual cumulative Reel views chart: 1,962 timestamped readings and 5,045,109 observed views on 23 Dec 2026 at 17:53:13 MYT" /></a>
 
